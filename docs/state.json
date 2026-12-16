@@ -1,11 +1,38 @@
 {
-  "as_of": "2026-12-16T05:31",
+  "as_of": "2026-12-16T20:44",
   "day": "2026-12-16",
   "weekday": "Wednesday",
-  "highlights": [],
+  "highlights": [
+    "1 trade setup(s) pending your ok"
+  ],
   "trade": {
-    "summary": "MIXED \u2014 standing down, no setups.",
-    "proposals": [],
+    "summary": "RISK-ON (score +0.80) \u2014 1 setup(s), pending your approval.",
+    "proposals": [
+      {
+        "instrument": "NQ",
+        "direction": "long",
+        "setup": "IB breakout",
+        "entry": 28226.0,
+        "stop": 28196.0,
+        "target": 28316.0,
+        "size": 2,
+        "account": "Lucid-01",
+        "point_value": 20.0,
+        "rationale": "Reclaim of 28,226 pivot with KOSPI-led semis bid.  [risk $1,200, 3.0R]"
+      }
+    ],
+    "verdict": "RISK-ON",
+    "score": 0.8,
+    "signals": {
+      "vix": "risk-on",
+      "smh": "risk-on",
+      "ewy_kospi": "risk-on",
+      "ief": "risk-on",
+      "shy": "neutral",
+      "usdjpy": "neutral",
+      "dealer_gamma": "long gamma (supportive)",
+      "news": "no major scheduled events"
+    },
     "stubbed": false
   },
   "long_term": {
